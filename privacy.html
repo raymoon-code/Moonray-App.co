@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy | Moonray LLC Apps</title>
-  <meta name="description" content="Privacy Policy for MusiMoon, PhoneToTV, Alo Translate, and all Moonray LLC applications. Learn how we prioritize on-device privacy.">
+  <meta name="description" content="Privacy Policy for MusiMoon, PhoneToTV, Alo Translate, Bida Gom, and all Moonray LLC applications. Learn how we prioritize privacy.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -191,13 +191,17 @@
       <img src="logo/phonetotv_logo.png" alt="PhoneToTV" class="app-tab-icon">
       PhoneToTV
     </button>
+    <button class="app-tab" onclick="switchApp('bida_gom')">
+      <span>🎱</span>
+      Bida Gom
+    </button>
     <button class="app-tab" onclick="switchApp('general')">
-      <span>🚀</span> Moonray Suite
+      <span>🚀</span>
+      Moonray Suite
     </button>
   </div>
 
   <div class="page-body">
-
     <div style="text-align:center; margin-bottom: 32px;">
       <span class="effective-date">✅ Effective Date: June 15, 2026</span>
     </div>
@@ -205,7 +209,7 @@
     <!-- ==================================== MUSIMOON PRIVACY ==================================== -->
     <div id="content-musimoon" class="app-content-group active">
       <div class="policy-card animate-on-scroll">
-        <h2>1. Overview &amp; Privacy Commitment</h2>
+        <h2>1. Overview & Privacy Commitment</h2>
         <div class="policy-highlight">
           <strong>Short Version:</strong> MusiMoon Player processes your music library and playlists 100% locally on your device. We do not track your listening habits, harvest metadata, or operate user tracking servers.
         </div>
@@ -213,7 +217,7 @@
       </div>
 
       <div class="policy-card animate-on-scroll">
-        <h2>2. On-Device Music &amp; Media Access</h2>
+        <h2>2. On-Device Music & Media Access</h2>
         <p>MusiMoon requests permission to access your local Apple Music Library and Device Storage (<code>MPMediaLibrary</code>) solely to read your audio files, song metadata (Artist, Title, Album), and artwork for local playback within the app.</p>
         <ul>
           <li><strong>No Cloud Uploads:</strong> Your personal music files, listening history, and playlist data never leave your device.</li>
@@ -222,7 +226,7 @@
       </div>
 
       <div class="policy-card animate-on-scroll">
-        <h2>3. Third-Party Analytics &amp; Advertising</h2>
+        <h2>3. Third-Party Analytics & Advertising</h2>
         <p>MusiMoon does not contain third-party tracking SDKs or cross-site ad trackers. We do not sell, rent, or trade your listening information to advertisers.</p>
       </div>
     </div>
@@ -230,7 +234,7 @@
     <!-- ==================================== ALO TRANSLATE PRIVACY ==================================== -->
     <div id="content-alo_translate" class="app-content-group">
       <div class="policy-card animate-on-scroll">
-        <h2>1. Overview &amp; Privacy Commitment</h2>
+        <h2>1. Overview & Privacy Commitment</h2>
         <div class="policy-highlight">
           <strong>Short Version:</strong> Alo Translate stores profiles and conversation histories on your physical device. Translation API requests are stateless and not saved to user accounts.
         </div>
@@ -238,7 +242,7 @@
       </div>
 
       <div class="policy-card animate-on-scroll">
-        <h2>2. Device Permissions &amp; Encryption</h2>
+        <h2>2. Device Permissions & Encryption</h2>
         <p>The app requests access to the <strong>Microphone</strong> and <strong>Speech Recognition</strong> to transcribe and translate your voice. All personal user profiles are encrypted locally using iOS Keychain Services.</p>
       </div>
 
@@ -251,7 +255,7 @@
     <!-- ==================================== PHONETOTV PRIVACY ==================================== -->
     <div id="content-phonetotv" class="app-content-group">
       <div class="policy-card animate-on-scroll">
-        <h2>1. Local Network Permission &amp; TV Discovery</h2>
+        <h2>1. Local Network Permission & TV Discovery</h2>
         <div class="policy-highlight">
           <strong>Short Version:</strong> PhoneToTV uses your Local Wi-Fi Network strictly to discover DLNA and Smart TV receivers. We do not log, inspect, or store your streamed media contents.
         </div>
@@ -259,8 +263,39 @@
       </div>
 
       <div class="policy-card animate-on-scroll">
-        <h2>2. Media Streaming &amp; Privacy</h2>
+        <h2>2. Media Streaming & Privacy</h2>
         <p>Screen mirroring and video streaming signals are transmitted directly over your local Wi-Fi router from your phone to your TV screen. No video content or browsing activity is transmitted to external cloud servers.</p>
+      </div>
+    </div>
+
+    <!-- ==================================== BIDA GOM PRIVACY ==================================== -->
+    <div id="content-bida_gom" class="app-content-group">
+      <div class="policy-card animate-on-scroll">
+        <h2>1. Overview & Privacy Commitment</h2>
+        <div class="policy-highlight">
+          <strong>Short Version:</strong> Bida Gom collects only the account, profile, gameplay, and purchase data necessary for multiplayer matchmaking, friends, and in-app purchases. All data is used strictly for App Functionality and is never used for third-party ad tracking.
+        </div>
+        <p>Bida Gom ("we", "our", or "the App") is a 3-Cushion &amp; Carom Billiards iOS game developed by Moonray LLC. This Privacy Policy explains what data is collected, how it is used, and how you can delete your account.</p>
+      </div>
+
+      <div class="policy-card animate-on-scroll">
+        <h2>2. Data We Collect & How It Is Used</h2>
+        <ul>
+          <li><strong>Account &amp; Authentication Info (Firebase Auth):</strong> When you sign in using Sign in with Apple, Google, Email, or Guest mode, we collect your <strong>Name</strong>, <strong>Email Address</strong> (if provided), and unique <strong>User ID</strong> to authenticate your session and sync your player profile.</li>
+          <li><strong>Optional Profile Photo (User Content):</strong> If you choose to upload a profile avatar using iOS <code>PhotosPicker</code>, only the selected image is uploaded and linked to your profile. Bida Gom does not access or scan your photo library.</li>
+          <li><strong>Gameplay Stats, Friends &amp; Cues (Firebase Firestore):</strong> Match results, coin balances, owned cues, and your friends list are stored in Firebase Firestore so you can play online matches, challenge friends, and preserve your progress.</li>
+          <li><strong>In-App Purchases (Apple StoreKit):</strong> Coin packs and VIP Membership purchases are processed securely by Apple StoreKit. We record your <strong>Purchase History</strong> and entitlement state solely to credit coins and unlock VIP features. We never collect or store payment card details.</li>
+        </ul>
+      </div>
+
+      <div class="policy-card animate-on-scroll">
+        <h2>3. No Third-Party Ad Tracking</h2>
+        <p>Bida Gom does not contain third-party advertising SDKs, cross-app tracking identifiers, or data-broker integrations. Data linked to your account is used exclusively for <strong>App Functionality</strong> and is <strong>not used for tracking</strong>.</p>
+      </div>
+
+      <div class="policy-card animate-on-scroll">
+        <h2>4. Account & Data Deletion (Xoá Tài Khoản)</h2>
+        <p>You can permanently delete your Bida Gom account and associated cloud data at any time directly inside the app via <strong>Profile / Settings → Xoá Tài Khoản</strong>. You may also request deletion by emailing <a href="mailto:contact@moonray.store" style="color:var(--blue-light); font-weight:700;">contact@moonray.store</a>.</p>
       </div>
     </div>
 
@@ -269,7 +304,7 @@
       <div class="policy-card animate-on-scroll">
         <h2>1. Moonray LLC Umbrella Privacy Policy</h2>
         <p>All applications built by Moonray LLC follow our strict "Privacy by Design" framework. We minimize data collection, prioritize local on-device processing, and provide user-controlled data deletion options.</p>
-        <p>For any privacy inquiries regarding MusiMoon, Alo Translate, PhoneToTV, or other applications, contact us at <a href="mailto:raymooninvest@gmail.com" style="color:var(--blue-light); font-weight:700;">raymooninvest@gmail.com</a>.</p>
+        <p>For any privacy inquiries regarding MusiMoon, Alo Translate, PhoneToTV, Bida Gom, or other applications, contact us at <a href="mailto:raymooninvest@gmail.com" style="color:var(--blue-light); font-weight:700;">raymooninvest@gmail.com</a>.</p>
       </div>
     </div>
 
@@ -278,10 +313,10 @@
       <h2>Contact Us Regarding Privacy</h2>
       <p>If you have any questions or requests regarding your data privacy across any Moonray LLC application, please email our privacy team:</p>
       <p style="margin-top:10px;">
-        <a href="mailto:raymooninvest@gmail.com" style="color: var(--blue-light); font-weight: 700;">📧 raymooninvest@gmail.com</a>
+        <a href="mailto:contact@moonray.store" style="color: var(--blue-light); font-weight: 700;">📧 contact@moonray.store</a> ·
+        <a href="mailto:raymooninvest@gmail.com" style="color: var(--blue-light); font-weight: 700;">raymooninvest@gmail.com</a>
       </p>
     </div>
-
   </div>
 
   <footer>
@@ -302,6 +337,7 @@
           <a href="index.html#apps">MusiMoon Player</a>
           <a href="index.html#apps">Alo Translate</a>
           <a href="index.html#apps">PhoneToTV</a>
+          <a href="index.html#apps">Bida Gom</a>
         </div>
         <div class="footer-col">
           <h5>Company</h5>
@@ -339,6 +375,11 @@
         sub: "Local network streaming privacy for PhoneToTV.",
         logo: "logo/phonetotv_logo.png"
       },
+      bida_gom: {
+        name: "Bida Gom",
+        sub: "Account, gameplay, and StoreKit purchase privacy for Bida Gom.",
+        logo: "logo/musimoon_logo.png"
+      },
       general: {
         name: "Moonray LLC Suite",
         sub: "General privacy policy for all Moonray applications.",
@@ -375,7 +416,9 @@
     });
 
     const observer = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+      entries.forEach(e => {
+        if (e.isIntersecting) e.target.classList.add('visible');
+      });
     }, { threshold: 0.1 });
     document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
 
