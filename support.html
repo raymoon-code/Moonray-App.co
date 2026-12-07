@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Support & FAQs | Moonray LLC Apps</title>
-  <meta name="description" content="Official Support and Frequently Asked Questions for MusiMoon, Alo Translate, PhoneToTV, and all Moonray LLC applications.">
+  <meta name="description" content="Official Support and Frequently Asked Questions for MusiMoon, Alo Translate, PhoneToTV, Bida Gom, and all Moonray LLC applications.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -156,12 +156,7 @@
     }
     .contact-strip h3 { font-size: 22px; font-weight: 800; margin-bottom: 10px; }
     .contact-strip p { font-size: 15px; color: var(--text-2); margin-bottom: 24px; }
-    .contact-strip .actions {
-      display: flex;
-      gap: 12px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
+    .contact-strip .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
     @media (max-width: 600px) {
       .page-hero { flex-direction: column; padding: 50px 20px 30px; }
       .app-switcher { padding: 0 20px 80px; }
@@ -192,7 +187,7 @@
           <li><a href="index.html#contact">Contact</a></li>
         </ul>
       </nav>
-      <a href="mailto:raymooninvest@gmail.com" class="nav-cta">Email Support</a>
+      <a href="mailto:contact@moonray.store" class="nav-cta">Email Support</a>
     </div>
   </header>
 
@@ -200,7 +195,7 @@
     <img src="logo/musimoon_logo.png" alt="App Logo" class="page-hero-icon" id="heroIcon">
     <div>
       <div class="section-label" style="margin-bottom:8px;" id="heroAppLabel">MusiMoon Player</div>
-      <h1>Help <span class="gradient-text">&amp; Support</span></h1>
+      <h1>Help <span class="gradient-text">& Support</span></h1>
       <p id="heroAppSub">Everything you need to know about using MusiMoon Player.</p>
     </div>
   </div>
@@ -219,8 +214,13 @@
       <img src="logo/phonetotv_logo.png" alt="PhoneToTV" class="app-tab-icon">
       PhoneToTV
     </button>
+    <button class="app-tab" onclick="switchApp('bida_gom')">
+      <span>🎱</span>
+      Bida Gom
+    </button>
     <button class="app-tab" onclick="switchApp('general')">
-      <span>🚀</span> Moonray Suite
+      <span>🚀</span>
+      Moonray Suite
     </button>
   </div>
 
@@ -232,7 +232,7 @@
       <div class="faq-section animate-on-scroll">
         <div class="faq-section-header">
           <span class="icon">🎵</span>
-          <h2>MusiMoon — Music &amp; Playlist Features</h2>
+          <h2>MusiMoon — Music & Playlist Features</h2>
         </div>
         <div class="faq-list">
           <div class="faq-item">
@@ -244,6 +244,7 @@
               MusiMoon is an iOS offline and online music player designed for high-fidelity playback, seamless playlist creation, background audio streaming, and personal music organization. Available on the Apple App Store.
             </div>
           </div>
+
           <div class="faq-item">
             <div class="faq-question">
               How do I import songs and create custom playlists?
@@ -253,6 +254,7 @@
               Tap the "+" button in the Playlists tab to create a new collection. You can add songs from your local device storage, Apple Music library, or cloud imports. Drag and drop to rearrange your play queue at any time.
             </div>
           </div>
+
           <div class="faq-item">
             <div class="faq-question">
               Does MusiMoon support background playback and lock screen controls?
@@ -262,6 +264,7 @@
               Yes! MusiMoon integrates with iOS Now Playing controls and AirPlay. You can pause, skip tracks, adjust volume, and view album artwork directly from your iPhone lock screen, Control Center, or connected Bluetooth devices.
             </div>
           </div>
+
           <div class="faq-item">
             <div class="faq-question">
               Is an internet connection required to play my songs?
@@ -278,7 +281,7 @@
       <div class="faq-section animate-on-scroll">
         <div class="faq-section-header">
           <span class="icon">🛠️</span>
-          <h2>MusiMoon — Troubleshooting &amp; Audio Settings</h2>
+          <h2>MusiMoon — Troubleshooting & Audio Settings</h2>
         </div>
         <div class="faq-list">
           <div class="faq-item">
@@ -290,6 +293,7 @@
               Ensure Background App Refresh and Media Library permissions are enabled in iPhone Settings → MusiMoon. Also make sure Low Power Mode is not restricting background audio playback.
             </div>
           </div>
+
           <div class="faq-item">
             <div class="faq-question">
               How do I back up or restore my custom playlists?
@@ -321,6 +325,7 @@
               Alo Translate is an AI-powered real-time voice interpreter. Select your source and target languages, tap the microphone button, and speak naturally. The app transcribes your voice, translates it with AI, and reads the translation out loud.
             </div>
           </div>
+
           <div class="faq-item">
             <div class="faq-question">
               Which languages are supported?
@@ -330,6 +335,7 @@
               Alo Translate supports over 40 languages including English, Spanish, French, German, Chinese, Japanese, Korean, Vietnamese, Arabic, Portuguese, and more.
             </div>
           </div>
+
           <div class="faq-item">
             <div class="faq-question">
               Where is my translation history stored?
@@ -339,13 +345,14 @@
               All personal profiles and conversation logs are stored securely on your physical device using iOS Keychain Services. We do not store your private conversation history on cloud databases.
             </div>
           </div>
+
           <div class="faq-item">
             <div class="faq-question">
               Microphone or speech recognition is not responding.
               <span class="faq-chevron">▼</span>
             </div>
             <div class="faq-answer">
-              Go to iOS Settings → Privacy &amp; Security → Microphone and ensure Alo Translate is enabled. Also verify Speech Recognition permissions are granted.
+              Go to iOS Settings → Privacy & Security → Microphone and ensure Alo Translate is enabled. Also verify Speech Recognition permissions are granted.
             </div>
           </div>
         </div>
@@ -358,7 +365,7 @@
       <div class="faq-section animate-on-scroll">
         <div class="faq-section-header">
           <span class="icon">📺</span>
-          <h2>PhoneToTV — Screen Mirroring &amp; DLNA Casting</h2>
+          <h2>PhoneToTV — Screen Mirroring & DLNA Casting</h2>
         </div>
         <div class="faq-list">
           <div class="faq-item">
@@ -370,6 +377,7 @@
               Ensure both your iPhone and Smart TV (Samsung Tizen, LG WebOS, Sony Android TV, or DLNA receiver) are connected to the exact same Wi-Fi network. Open PhoneToTV, select your TV from the auto-discovery list, and tap Start Mirroring or Stream Video.
             </div>
           </div>
+
           <div class="faq-item">
             <div class="faq-question">
               Why is my Smart TV not appearing in the discovery list?
@@ -379,6 +387,7 @@
               1) Verify Local Network permission is enabled in iOS Settings → PhoneToTV. 2) Ensure your TV is turned on and connected to the same Wi-Fi subnet. 3) Restart your Wi-Fi router if device discovery is blocked by router AP isolation.
             </div>
           </div>
+
           <div class="faq-item">
             <div class="faq-question">
               Can I cast web videos directly to my TV?
@@ -386,6 +395,67 @@
             </div>
             <div class="faq-answer">
               Yes! PhoneToTV includes an in-app Web Video Sniffer. Navigate to any video website using the built-in browser, and PhoneToTV will automatically extract the video link and stream it directly to your Smart TV in high definition.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================================== BIDA GOM CONTENT ==================================== -->
+    <div id="content-bida_gom" class="app-content-group">
+      <div class="faq-section animate-on-scroll">
+        <div class="faq-section-header">
+          <span class="icon">🎱</span>
+          <h2>Bida Gom — Gameplay Rules & Modes</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-question">
+              What game modes are available in Bida Gom?
+              <span class="faq-chevron">▼</span>
+            </div>
+            <div class="faq-answer">
+              Bida Gom supports three authentic Carom Billiards modes: <strong>3-Cushion (3 Băng)</strong>, <strong>Libre (Bida Tự Do)</strong>, and <strong>4-Ball (4 Bi)</strong>. You can practice solo, challenge the AI in <em>Đấu Với Máy (Vs AI)</em>, or compete in online PvP and friend matches.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              How do 3-Cushion, Libre, and 4-Ball scoring rules work?
+              <span class="faq-chevron">▼</span>
+            </div>
+            <div class="faq-answer">
+              <strong>3-Cushion:</strong> Your cue ball must contact at least 3 table cushions before contacting the second object ball.<br>
+              <strong>Libre:</strong> Score by caroming your cue ball off both object balls without a mandatory cushion count.<br>
+              <strong>4-Ball:</strong> Strike both red object balls with your cue ball to score, while avoiding contact with the opponent's cue ball.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-section animate-on-scroll">
+        <div class="faq-section-header">
+          <span class="icon">👥</span>
+          <h2>Bida Gom — Account, Friends & VIP / IAP Support</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-question">
+              How do accounts, friends, and Account Deletion work?
+              <span class="faq-chevron">▼</span>
+            </div>
+            <div class="faq-answer">
+              Sign in with Apple, Google, Email, or Guest mode to save your match stats, coin balance, custom cues, and friends list in Firebase. You can add and challenge friends directly in-app, and you can permanently delete your account anytime from <strong>Profile / Settings → Xoá Tài Khoản</strong>.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              How do I restore my VIP Membership or resolve an In-App Purchase issue?
+              <span class="faq-chevron">▼</span>
+            </div>
+            <div class="faq-answer">
+              Open the <strong>Shop / VIP</strong> screen in Bida Gom and tap <strong>Restore Purchases</strong> while signed in with the same Apple ID to restore <em>Thành Viên VIP</em> (Vs AI Practice unlock). Coin packs are consumable items credited immediately after purchase. For billing assistance, contact <a href="mailto:contact@moonray.store" style="color:var(--blue-light);">contact@moonray.store</a> or visit <a href="https://reportaproblem.apple.com" target="_blank" style="color:var(--blue-light);">reportaproblem.apple.com</a>.
             </div>
           </div>
         </div>
@@ -409,6 +479,7 @@
               Moonray LLC is an independent software development studio crafting high-quality, privacy-first iOS, Web, and Smart TV applications.
             </div>
           </div>
+
           <div class="faq-item">
             <div class="faq-question">
               How do I request a refund for an App Store purchase?
@@ -425,14 +496,13 @@
     <!-- Contact Strip -->
     <div class="contact-strip animate-on-scroll" style="margin-top:40px;">
       <h3>Still have questions or need technical help?</h3>
-      <p>Our support team responds quickly to help resolve any issues with MusiMoon, Alo Translate, PhoneToTV, or our web products.</p>
+      <p>Our support team responds quickly to help resolve any issues with MusiMoon, Alo Translate, PhoneToTV, Bida Gom, or our web products.</p>
       <div class="actions">
-        <a href="mailto:raymooninvest@gmail.com" class="btn-primary">📧 Email Support (raymooninvest@gmail.com)</a>
+        <a href="mailto:contact@moonray.store" class="btn-primary">📧 Email Support (contact@moonray.store)</a>
         <a href="privacy.html" class="btn-ghost">Privacy Policy</a>
         <a href="terms.html" class="btn-ghost">Terms of Use</a>
       </div>
     </div>
-
   </div>
 
   <footer>
@@ -453,6 +523,7 @@
           <a href="index.html#apps">MusiMoon Player</a>
           <a href="index.html#apps">Alo Translate</a>
           <a href="index.html#apps">PhoneToTV</a>
+          <a href="index.html#apps">Bida Gom</a>
         </div>
         <div class="footer-col">
           <h5>Company</h5>
@@ -489,6 +560,11 @@
         name: "PhoneToTV",
         sub: "Smart TV screen mirroring & DLNA video streaming support.",
         logo: "logo/phonetotv_logo.png"
+      },
+      bida_gom: {
+        name: "Bida Gom",
+        sub: "Carom billiards rules, account & friends, VIP membership, and IAP support.",
+        logo: "logo/musimoon_logo.png"
       },
       general: {
         name: "Moonray LLC Suite",
@@ -529,7 +605,9 @@
 
     // Observer for animations
     const observer = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+      entries.forEach(e => {
+        if (e.isIntersecting) e.target.classList.add('visible');
+      });
     }, { threshold: 0.1 });
     document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
 
