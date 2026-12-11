@@ -1,191 +1,431 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alo Translate - Privacy Policy</title>
+  <title>Privacy Policy | Moonray LLC Apps</title>
+  <meta name="description" content="Privacy Policy for MusiMoon, PhoneToTV, Alo Translate, Bida Gom, and all Moonray LLC applications. Learn how we prioritize privacy.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
   <style>
-    :root {
-      --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-      --card-bg: rgba(30, 41, 59, 0.7);
-      --card-border: rgba(255, 255, 255, 0.08);
-      --text-main: #f8fafc;
-      --text-muted: #94a3b8;
-      --primary: #3b82f6;
-      --primary-hover: #2563eb;
-    }
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-    body {
-      background: var(--bg-gradient);
-      color: var(--text-main);
-      font-family: 'Outfit', sans-serif;
-      min-height: 100vh;
-      line-height: 1.6;
-    }
-    header {
-      background: rgba(15, 23, 42, 0.8);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--card-border);
-      padding: 20px 5vw;
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .logo-container {
+    .page-hero {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 80px 32px 40px;
       display: flex;
       align-items: center;
+      gap: 24px;
+    }
+    .page-hero-icon {
+      width: 80px;
+      height: 80px;
+      border-radius: 20px;
+      flex-shrink: 0;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease;
+    }
+    .page-hero h1 {
+      font-size: clamp(30px, 5vw, 48px);
+      font-weight: 900;
+      letter-spacing: -1.5px;
+      line-height: 1.1;
+    }
+    .page-hero p { font-size: 16px; color: var(--text-2); margin-top: 8px; }
+    .app-switcher {
+      max-width: 1200px;
+      margin: 0 auto 40px;
+      padding: 0 32px;
+      display: flex;
       gap: 12px;
+      overflow-x: auto;
+      padding-bottom: 8px;
     }
-    .logo-text {
-      font-size: 24px;
+    .app-tab {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 50px;
+      font-size: 14px;
       font-weight: 700;
-      letter-spacing: 0.5px;
-      background: linear-gradient(to right, #60a5fa, #3b82f6);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    nav a {
-      color: var(--text-muted);
+      color: var(--text-2);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: var(--transition);
       text-decoration: none;
+    }
+    .app-tab:hover { border-color: var(--blue-light); color: var(--text); }
+    .app-tab.active {
+      background: var(--blue);
+      border-color: var(--blue);
+      color: white;
+      box-shadow: 0 4px 20px rgba(59, 130, 246, 0.4);
+    }
+    .app-tab-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      object-fit: cover;
+    }
+    .page-body {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 0 32px 100px;
+    }
+    .app-content-group { display: none; }
+    .app-content-group.active { display: block; }
+    .policy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      margin-bottom: 20px;
+      transition: var(--transition);
+    }
+    .policy-card:hover { border-color: var(--border-light); }
+    .policy-card h2 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--blue-light);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .policy-card p {
+      font-size: 14px;
+      color: var(--text-2);
+      line-height: 1.8;
+      margin-bottom: 14px;
+    }
+    .policy-card p:last-child { margin-bottom: 0; }
+    .policy-card ul {
+      padding-left: 20px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .policy-card li { font-size: 14px; color: var(--text-2); line-height: 1.7; }
+    .policy-card strong { color: var(--text); }
+    .policy-highlight {
+      background: rgba(59,130,246,0.07);
+      border: 1px solid rgba(59,130,246,0.18);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 16px;
+      font-size: 14px;
+      color: var(--text-2);
+      line-height: 1.7;
+    }
+    .policy-highlight strong { color: var(--blue-light); }
+    .effective-date {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16,185,129,0.08);
+      border: 1px solid rgba(16,185,129,0.2);
+      color: var(--green);
+      font-size: 12px;
       font-weight: 600;
-      font-size: 15px;
-      transition: color 0.2s;
-      margin-left: 20px;
-    }
-    nav a:hover {
-      color: var(--text-main);
-    }
-    main {
-      max-width: 800px;
-      margin: 40px auto 80px;
-      padding: 0 20px;
-    }
-    .hero {
-      text-align: center;
+      padding: 5px 14px;
+      border-radius: 50px;
       margin-bottom: 40px;
     }
-    .hero h1 {
-      font-size: 38px;
-      font-weight: 700;
-      margin-bottom: 12px;
-    }
-    .hero p {
-      font-size: 16px;
-      color: var(--text-muted);
-    }
-    .card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 16px;
-      padding: 35px;
-      margin-bottom: 30px;
-      backdrop-filter: blur(8px);
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
-    }
-    h2 {
-      font-size: 20px;
-      margin-top: 25px;
-      margin-bottom: 12px;
-      color: #60a5fa;
-      border-bottom: 1px solid var(--card-border);
-      padding-bottom: 6px;
-    }
-    h2:first-of-type {
-      margin-top: 0;
-    }
-    p, ul {
-      margin-bottom: 18px;
-      font-size: 15px;
-      color: #cbd5e1;
-    }
-    ul {
-      padding-left: 20px;
-    }
-    li {
-      margin-bottom: 8px;
-    }
-    strong {
-      color: var(--text-main);
-    }
-    footer {
-      text-align: center;
-      padding: 40px 20px;
-      color: var(--text-muted);
-      font-size: 14px;
-      border-top: 1px solid var(--card-border);
-    }
-    footer a {
-      color: var(--primary);
-      text-decoration: none;
-    }
-    footer a:hover {
-      text-decoration: underline;
+    @media (max-width: 600px) {
+      .page-hero { flex-direction: column; padding: 50px 20px 30px; }
+      .app-switcher { padding: 0 20px 80px; }
+      .page-body { padding: 0 20px 80px; }
+      .policy-card { padding: 24px 20px; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="logo-container">
-      <span class="logo-text">Alo Translate</span>
+
+  <header id="top">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">M</div>
+        <div class="brand-text">
+          <span class="brand-name">Moonray</span>
+          <span class="brand-tagline">LLC</span>
+        </div>
+      </a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html#apps">Apps</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="support.html" class="nav-cta">Get Support</a>
     </div>
-    <nav>
-      <a href="support.html">Support</a>
-    </nav>
   </header>
 
-  <main>
-    <section class="hero">
-      <h1>Privacy Policy</h1>
-      <p>Effective Date: June 15, 2026</p>
-    </section>
+  <div class="page-hero">
+    <img src="logo/musimoon_logo.png" alt="App Logo" class="page-hero-icon" id="heroIcon">
+    <div>
+      <div class="section-label" style="margin-bottom:8px;" id="heroAppLabel">MusiMoon Player</div>
+      <h1>Privacy <span class="gradient-text">Policy</span></h1>
+      <p id="heroAppSub">Your privacy is not an afterthought — it's our core foundation.</p>
+    </div>
+  </div>
 
-    <section class="card">
-      <h2>1. Overview</h2>
-      <p>Alo Translate ("we", "our", or "the App") is committed to protecting your privacy. Alo Translate is built to operate as a local-first voice interpretation utility. This Privacy Policy details how we handle information you input into the App.</p>
+  <!-- App Switcher Tabs -->
+  <div class="app-switcher">
+    <button class="app-tab active" onclick="switchApp('musimoon')">
+      <img src="logo/musimoon_logo.png" alt="MusiMoon" class="app-tab-icon">
+      MusiMoon Player
+    </button>
+    <button class="app-tab" onclick="switchApp('alo_translate')">
+      <img src="logo/alo_translate_logo.png" alt="Alo Translate" class="app-tab-icon">
+      Alo Translate
+    </button>
+    <button class="app-tab" onclick="switchApp('phonetotv')">
+      <img src="logo/phonetotv_logo.png" alt="PhoneToTV" class="app-tab-icon">
+      PhoneToTV
+    </button>
+    <button class="app-tab" onclick="switchApp('bida_gom')">
+      <span>🎱</span>
+      Bida Gom
+    </button>
+    <button class="app-tab" onclick="switchApp('general')">
+      <span>🚀</span>
+      Moonray Suite
+    </button>
+  </div>
 
-      <h2>2. Data Storage Policy (On-Device Only)</h2>
-      <p>Your privacy is our core priority. <strong>All personal profiles, custom fields, and conversation histories are stored exclusively on your physical device</strong> using secure, encrypted local storage (via Keychain Services on iOS). We do not run external user databases or sync your personal details to cloud profiles.</p>
+  <div class="page-body">
+    <div style="text-align:center; margin-bottom: 32px;">
+      <span class="effective-date">✅ Effective Date: June 15, 2026</span>
+    </div>
 
-      <h2>3. Optional Personal Information Collection</h2>
-      <p>To assist with translations during medical, tax, legal, or rental consultations, the App allows you to pre-fill common personal fields (such as Full Name, Date of Birth, Gender, Phone Number, Home Address, and Emergency Contact). <strong>All of these fields are entirely optional.</strong> You are not required to provide any personal details to use the primary translation and voice interpretation features of the App. If provided, this data is only used as conversational context when translating to help the AI helper suggest accurate responses.</p>
+    <!-- ==================================== MUSIMOON PRIVACY ==================================== -->
+    <div id="content-musimoon" class="app-content-group active">
+      <div class="policy-card animate-on-scroll">
+        <h2>1. Overview & Privacy Commitment</h2>
+        <div class="policy-highlight">
+          <strong>Short Version:</strong> MusiMoon Player processes your music library and playlists 100% locally on your device. We do not track your listening habits, harvest metadata, or operate user tracking servers.
+        </div>
+        <p>MusiMoon Player ("we", "our", or "the App") respects your privacy. This policy explains how media library access and audio data are handled on your device.</p>
+      </div>
 
-      <h2>4. Transient Processing for Translation and AI</h2>
-      <p>To provide translation and AI follow-up features, voice recordings are converted to text and text inputs are translated using secure, transient APIs. These requests are stateless; they do not associate inputs with your personal identity, and the service providers do not retain your input text or voice data for model training or permanent storage.</p>
+      <div class="policy-card animate-on-scroll">
+        <h2>2. On-Device Music & Media Access</h2>
+        <p>MusiMoon requests permission to access your local Apple Music Library and Device Storage (<code>MPMediaLibrary</code>) solely to read your audio files, song metadata (Artist, Title, Album), and artwork for local playback within the app.</p>
+        <ul>
+          <li><strong>No Cloud Uploads:</strong> Your personal music files, listening history, and playlist data never leave your device.</li>
+          <li><strong>Local Storage:</strong> Custom playlists and equalizer presets are saved strictly in your device's local application sandbox.</li>
+        </ul>
+      </div>
 
-      <h2>5. Device Permissions</h2>
-      <p>The App requests access to the following device features:</p>
-      <ul>
-        <li><strong>Microphone:</strong> Required to capture speech for real-time transcription and translation.</li>
-        <li><strong>Speech Recognition:</strong> Required to translate spoken words into text.</li>
-      </ul>
-      <p>You may revoke these permissions at any time via your device's settings.</p>
+      <div class="policy-card animate-on-scroll">
+        <h2>3. Third-Party Analytics & Advertising</h2>
+        <p>MusiMoon does not contain third-party tracking SDKs or cross-site ad trackers. We do not sell, rent, or trade your listening information to advertisers.</p>
+      </div>
+    </div>
 
-      <h2>6. Complete Account and Data Deletion</h2>
-      <p>We provide you with full control over your data. Because all data is stored on-device, you can permanently erase it at any time directly within the App:
-      <ul>
-        <li>Open the Profile Sheet (person icon at the top right).</li>
-        <li>Select the <strong>Cài đặt chung (General Settings)</strong> tab.</li>
-        <li>Scroll to the bottom and click <strong>Xóa tài khoản & Dữ liệu (Delete Account & Data)</strong> under the "Account & Privacy" section.</li>
-      </ul>
-      Confirming this action will immediately and permanently erase all secure storage keys, personalized profiles, settings, and conversation histories from your physical device. Once deleted, this data cannot be recovered.</p>
+    <!-- ==================================== ALO TRANSLATE PRIVACY ==================================== -->
+    <div id="content-alo_translate" class="app-content-group">
+      <div class="policy-card animate-on-scroll">
+        <h2>1. Overview & Privacy Commitment</h2>
+        <div class="policy-highlight">
+          <strong>Short Version:</strong> Alo Translate stores profiles and conversation histories on your physical device. Translation API requests are stateless and not saved to user accounts.
+        </div>
+        <p>Alo Translate provides AI voice interpretation with an on-device-first architecture.</p>
+      </div>
 
-      <h2>7. Contact Us</h2>
-      <p>If you have any questions or feedback regarding this Privacy Policy, please contact us at: <a href="mailto:raymoon.code@gmail.com">raymoon.code@gmail.com</a>.</p>
-    </section>
-  </main>
+      <div class="policy-card animate-on-scroll">
+        <h2>2. Device Permissions & Encryption</h2>
+        <p>The app requests access to the <strong>Microphone</strong> and <strong>Speech Recognition</strong> to transcribe and translate your voice. All personal user profiles are encrypted locally using iOS Keychain Services.</p>
+      </div>
+
+      <div class="policy-card animate-on-scroll">
+        <h2>3. Stateless Translation Requests</h2>
+        <p>Audio snippets sent for translation processing are encrypted in-transit (HTTPS/TLS) and are stateless — no audio or text is linked to your personal identity or retained for AI model training.</p>
+      </div>
+    </div>
+
+    <!-- ==================================== PHONETOTV PRIVACY ==================================== -->
+    <div id="content-phonetotv" class="app-content-group">
+      <div class="policy-card animate-on-scroll">
+        <h2>1. Local Network Permission & TV Discovery</h2>
+        <div class="policy-highlight">
+          <strong>Short Version:</strong> PhoneToTV uses your Local Wi-Fi Network strictly to discover DLNA and Smart TV receivers. We do not log, inspect, or store your streamed media contents.
+        </div>
+        <p>PhoneToTV uses iOS <code>NSLocalNetworkUsageDescription</code> to detect Smart TVs (Samsung Tizen, LG WebOS, Sony, etc.) on your home network.</p>
+      </div>
+
+      <div class="policy-card animate-on-scroll">
+        <h2>2. Media Streaming & Privacy</h2>
+        <p>Screen mirroring and video streaming signals are transmitted directly over your local Wi-Fi router from your phone to your TV screen. No video content or browsing activity is transmitted to external cloud servers.</p>
+      </div>
+    </div>
+
+    <!-- ==================================== BIDA GOM PRIVACY ==================================== -->
+    <div id="content-bida_gom" class="app-content-group">
+      <div class="policy-card animate-on-scroll">
+        <h2>1. Overview & Privacy Commitment</h2>
+        <div class="policy-highlight">
+          <strong>Short Version:</strong> Bida Gom collects only the account, profile, gameplay, and purchase data necessary for multiplayer matchmaking, friends, and in-app purchases. All data is used strictly for App Functionality and is never used for third-party ad tracking.
+        </div>
+        <p>Bida Gom ("we", "our", or "the App") is a 3-Cushion &amp; Carom Billiards iOS game developed by Moonray LLC. This Privacy Policy explains what data is collected, how it is used, and how you can delete your account.</p>
+      </div>
+
+      <div class="policy-card animate-on-scroll">
+        <h2>2. Data We Collect & How It Is Used</h2>
+        <ul>
+          <li><strong>Account &amp; Authentication Info (Firebase Auth):</strong> When you sign in using Sign in with Apple, Google, Email, or Guest mode, we collect your <strong>Name</strong>, <strong>Email Address</strong> (if provided), and unique <strong>User ID</strong> to authenticate your session and sync your player profile.</li>
+          <li><strong>Optional Profile Photo (User Content):</strong> If you choose to upload a profile avatar using iOS <code>PhotosPicker</code>, only the selected image is uploaded and linked to your profile. Bida Gom does not access or scan your photo library.</li>
+          <li><strong>Gameplay Stats, Friends &amp; Cues (Firebase Firestore):</strong> Match results, coin balances, owned cues, and your friends list are stored in Firebase Firestore so you can play online matches, challenge friends, and preserve your progress.</li>
+          <li><strong>In-App Purchases (Apple StoreKit):</strong> Coin packs and VIP Membership purchases are processed securely by Apple StoreKit. We record your <strong>Purchase History</strong> and entitlement state solely to credit coins and unlock VIP features. We never collect or store payment card details.</li>
+        </ul>
+      </div>
+
+      <div class="policy-card animate-on-scroll">
+        <h2>3. No Third-Party Ad Tracking</h2>
+        <p>Bida Gom does not contain third-party advertising SDKs, cross-app tracking identifiers, or data-broker integrations. Data linked to your account is used exclusively for <strong>App Functionality</strong> and is <strong>not used for tracking</strong>.</p>
+      </div>
+
+      <div class="policy-card animate-on-scroll">
+        <h2>4. Account & Data Deletion (Xoá Tài Khoản)</h2>
+        <p>You can permanently delete your Bida Gom account and associated cloud data at any time directly inside the app via <strong>Profile / Settings → Xoá Tài Khoản</strong>. You may also request deletion by emailing <a href="mailto:contact@moonray.store" style="color:var(--blue-light); font-weight:700;">contact@moonray.store</a>.</p>
+      </div>
+    </div>
+
+    <!-- ==================================== GENERAL PRIVACY ==================================== -->
+    <div id="content-general" class="app-content-group">
+      <div class="policy-card animate-on-scroll">
+        <h2>1. Moonray LLC Umbrella Privacy Policy</h2>
+        <p>All applications built by Moonray LLC follow our strict "Privacy by Design" framework. We minimize data collection, prioritize local on-device processing, and provide user-controlled data deletion options.</p>
+        <p>For any privacy inquiries regarding MusiMoon, Alo Translate, PhoneToTV, Bida Gom, or other applications, contact us at <a href="mailto:raymooninvest@gmail.com" style="color:var(--blue-light); font-weight:700;">raymooninvest@gmail.com</a>.</p>
+      </div>
+    </div>
+
+    <!-- Contact Block -->
+    <div class="policy-card animate-on-scroll" style="margin-top:32px;">
+      <h2>Contact Us Regarding Privacy</h2>
+      <p>If you have any questions or requests regarding your data privacy across any Moonray LLC application, please email our privacy team:</p>
+      <p style="margin-top:10px;">
+        <a href="mailto:contact@moonray.store" style="color: var(--blue-light); font-weight: 700;">📧 contact@moonray.store</a> ·
+        <a href="mailto:raymooninvest@gmail.com" style="color: var(--blue-light); font-weight: 700;">raymooninvest@gmail.com</a>
+      </p>
+    </div>
+  </div>
 
   <footer>
-    <p>&copy; 2026 Alo Translate. All rights reserved. | <a href="support.html">Support</a></p>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <div class="brand-mark sm">M</div>
+          <div class="brand-text">
+            <span class="brand-name">Moonray</span>
+            <span class="brand-tagline">LLC</span>
+          </div>
+        </a>
+        <p>Crafting intelligent apps with care.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Products</h5>
+          <a href="index.html#apps">MusiMoon Player</a>
+          <a href="index.html#apps">Alo Translate</a>
+          <a href="index.html#apps">PhoneToTV</a>
+          <a href="index.html#apps">Bida Gom</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="index.html#about">About</a>
+          <a href="index.html#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Legal &amp; Support</h5>
+          <a href="support.html">Support &amp; FAQs</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Moonray LLC. All rights reserved.</p>
+      <p>Designed &amp; built with ❤️ by Moonray LLC</p>
+    </div>
   </footer>
+
+  <script>
+    const appData = {
+      musimoon: {
+        name: "MusiMoon Player",
+        sub: "On-device media privacy for MusiMoon Player & Playlists.",
+        logo: "logo/musimoon_logo.png"
+      },
+      alo_translate: {
+        name: "Alo Translate",
+        sub: "Privacy policy for Alo Translate AI voice interpreter.",
+        logo: "logo/alo_translate_logo.png"
+      },
+      phonetotv: {
+        name: "PhoneToTV",
+        sub: "Local network streaming privacy for PhoneToTV.",
+        logo: "logo/phonetotv_logo.png"
+      },
+      bida_gom: {
+        name: "Bida Gom",
+        sub: "Account, gameplay, and StoreKit purchase privacy for Bida Gom.",
+        logo: "logo/musimoon_logo.png"
+      },
+      general: {
+        name: "Moonray LLC Suite",
+        sub: "General privacy policy for all Moonray applications.",
+        logo: "logo/musimoon_logo.png"
+      }
+    };
+
+    function switchApp(appKey) {
+      document.querySelectorAll('.app-tab').forEach(tab => tab.classList.remove('active'));
+      document.querySelectorAll('.app-content-group').forEach(group => group.classList.remove('active'));
+
+      const activeGroup = document.getElementById('content-' + appKey);
+      if (activeGroup) activeGroup.classList.add('active');
+
+      const info = appData[appKey] || appData.musimoon;
+      document.getElementById('heroAppLabel').textContent = info.name;
+      document.getElementById('heroAppSub').textContent = info.sub;
+      document.getElementById('heroIcon').src = info.logo;
+
+      const buttons = document.querySelectorAll('.app-tab');
+      buttons.forEach(btn => {
+        if (btn.getAttribute('onclick').includes(appKey)) {
+          btn.classList.add('active');
+        }
+      });
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const appParam = urlParams.get('app') || window.location.hash.replace('#', '');
+      if (appParam && appData[appParam]) {
+        switchApp(appParam);
+      }
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) e.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+
+    const header = document.querySelector('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 30);
+    });
+  </script>
 </body>
 </html>
